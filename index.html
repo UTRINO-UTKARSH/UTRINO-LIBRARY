@@ -1,0 +1,63 @@
+<!-- build a webpage of a small digital library and enable userinput   -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Utrino's Digital Library</title>
+    <link rel="icon" type="image/png" href="default.png">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <nav>
+        <ul>
+            <li><a href="">Home</a></li>
+            <li class="dropdown"><a href="">Category</a>
+                   <div class="category-grid">
+                    <div class="card">📖 Fiction</div>
+                    <div class="card">🔬 Science</div>
+                    <div class="card">💡 Technology</div>
+                    <div class="card">🌍 History</div>
+                    <div class="card">🎨 Art</div>
+                    <div class="card">📜 Philosophy</div>
+                </div>
+            </li>
+            <li><a href="">Library</a></li>
+            <li><a href="">About</a></li>
+        </ul>
+    </nav>
+    <div class="header">
+        <h1 class="title">📔📔📔UTRINO'S LIBRARY📔📔📔</h1>
+        <div class="tagline">"Unlock Knowledge, One Book at a Time"</div>
+    </div>
+</header>
+<section class="content">
+      <span class="intro">
+                This is designed to get the books you are looking.<p>Just enter the book name and you will get all the
+                    info
+                    related it.</p>
+            </span>
+        </section>
+<div class="int">
+    <input type="text"  id="books" placeholder="Enter book name: ">
+    <button class="btn" id="search">Search</button>
+</div>
+<div id="Content">
+    <div>
+        <img src="default.png" alt="book logo" id="img">
+    </div>
+    <h2>Aurthor Name: <span class="details" id="Aurthor">Wait for a while</span> </h2>
+    <h2>Title: <span class="details" id="Title">Wait for a while</span> </h2>
+    <h2>Description: <span class="details" id="Des">lorem12</span> </h2>
+    <h2>Published on: <span class="details" id="date">Wait for a while</span> </h2>
+    <h2>Published By: <span class="details" id="by">Wait for a while</span> </h2>
+</div>
+
+<script src="library.js"></script>
+</body>
+
+</html>
